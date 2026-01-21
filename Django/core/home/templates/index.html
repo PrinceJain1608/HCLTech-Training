@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+</head>
+<body>
+  <h1>{{abcd}}</h1>
+  {% for i in names reversed %}
+    {% if forloop.first %}
+      <h1> Name of Students</h1>
+    {% endif %}
+    
+    <h1>{{forloop.counter}} Hello {{i}}</h1>
+    {% if forloop.last %}
+      <h1>Students list Ended</h1>
+      <h1>{{forloop.length}}</h1>
+    {% endif %}
+  {% endfor %}
+  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti obcaecati cum hic quasi reprehenderit, asperiores voluptas, dolor fugit numquam vero nemo veniam consequatur nisi iure sint earum. Ducimus, officiis sapiente?</p>
+</body>
+</html>

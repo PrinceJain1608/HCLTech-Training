@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for i in names%}
+    {%for j in names%}
+    <span>{{j}}</span>
+    {%if forloop.last and forloop.parentloop.last %}
+    <h3>nested loop end</h3>
+    {{forloop.parentloop}}
+    {% endif%}
+    {% endfor%}
+    <br>
+    {%endfor%}
+
+
+
+</body>
+</html>
